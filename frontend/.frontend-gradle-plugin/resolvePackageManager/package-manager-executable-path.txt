@@ -1,0 +1,1 @@
+/Users/edd/code/sonos-pod/frontend/node/bin/npm
